@@ -3,10 +3,10 @@ Branches are just simply a method to work for different semi projects of a same 
 
 ## Creating a new branch ##
 To create a new branch you can simply run: 
-# git checkout main
-# git pull origin main
-# git checkout -b <new-branch-name>
-# git push -u origin <new-branch-name>
+ git checkout main
+ git pull origin main
+ git checkout -b <new-branch-name>
+ git push -u origin <new-branch-name>
 
 ## HEAD in GIT ##
 HEAD is simply a pointer that points to the latest commit of the current branch you are working on. When we create a new branch it is automatically set as the HEAD branch.
@@ -26,25 +26,25 @@ git checkout orange-mode - This command switches to the orange-mode branch.
 After finishing the work on a certain branch it is necessary to merge the branches so that everything gets connected. There are  two types of git merges .i.e Fast-Forward merge and 3-way merge
 # fast forward merge:
 When you are done working on a branch, you can merge it back into the main branch. For this run:
-# git checkout main
-# git merge <branch-name>
+ git checkout main
+ git merge <branch-name>
 
 # 3-way merge:
 Here git looks at 3 different commits [common ancestor of branches + tips of each branch] and combines the changes into one merge commit. When you are done working on a branch, you can merge it back into the main branch. You can do it by running: 
-# git checkout main
-# git pull origin main
-# git merge bug-fix
-# git push origin main
+ git checkout main
+ git pull origin main
+ git merge bug-fix
+ git push origin main
 
 ## Some commands for Branches in GIT ##
-# Rename a branch:
+ Rename a branch:
 git branch -m <old-branch-name> <new-branch-name>
 
-# Delete a Branch: 
+ Delete a Branch: 
 git branch -d <branch-name>
 
-# Checkout a branch:
+ Checkout a branch:
 git checkout <branch-name>
 
-# List all branch:
+ List all branch:
 git branch

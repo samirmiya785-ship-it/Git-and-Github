@@ -3,11 +3,12 @@ Branches are just simply a method to work for different semi projects of a same 
 
 ## Creating a new branch ##
 To create a new branch you can simply run: 
+```bash
  git checkout main
  git pull origin main
  git checkout -b <new-branch-name>
  git push -u origin <new-branch-name>
-
+```
 ## HEAD in GIT ##
 HEAD is simply a pointer that points to the latest commit of the current branch you are working on. When we create a new branch it is automatically set as the HEAD branch.
 
@@ -31,13 +32,15 @@ When you are done working on a branch, you can merge it back into the main branc
 
 # 3-way merge:
 Here git looks at 3 different commits [common ancestor of branches + tips of each branch] and combines the changes into one merge commit. When you are done working on a branch, you can merge it back into the main branch. You can do it by running: 
+```bash
  git checkout main
  git pull origin main
  git merge bug-fix
  git push origin main
-
+```
 ## Some commands for Branches in GIT ##
  Rename a branch:
+ ```bash
 git branch -m <old-branch-name> <new-branch-name>
 
  Delete a Branch: 
@@ -48,3 +51,4 @@ git checkout <branch-name>
 
  List all branch:
 git branch
+```
